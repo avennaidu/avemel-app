@@ -7,22 +7,24 @@ const LOGO = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwU
 
 const SEED = {
   drivers: [
-    "Sizwe Mthethwa", "Cebisani Xhobiso", "Lungisani Lamula",
-    "Khethokwakhe Ngcobo", "Xolani Zuma", "Nkosiphendule Zintetweni",
-    "Bongani Zulu", "Brighton Zendera", "George Motsi",
-    "Nhlakanipho Gumede", "Ayanda Shoba", "Bheki Mkhize",
-    "Sbusiso Shezi", "Ndumiso Makatini", "Philani Dlamini",
-    "Sibusiso Mtshali", "Luyolo Mavundla", "Sandile Sokhulu",
-    "Mlungiseleli Mkhangwana", "Jabulani Mkhize", "Gabriel Maquina",
-    "Nkosinathi Ngubane", "Nkanyiso Ntshangase", "Kwanele Mtungwa",
-    "Mzimasi Buthi", "Samuel Mutongi", "Sakhiseni Mhlongo",
-    "Siphamandla Dikinyeka", "Derrick Mbhele", "Lusindiso Makhasi",
-    "Innocent Madonda", "Michael Matema", "Zimisele Mbambo",
-    "Irvin Dayi", "Sanele Hadebe", "Eugene Mtshali",
-    "Sakhisene Magwaza", "Lucas Langa", "Lereko Nkofo",
-    "Mandla Msomi", "Lethuxolo Moloi", "Andile Khanyile",
-    "Khetha Zungu", "Mbulisi Gumede", "Bonginkosi Sibiya",
-    "Nkosinathi Mndali",
+    "Sakhisene Magwaza", "Brighton Zendera", "Michael Matema",
+    "Samuel Mutongi", "Philani Dlamini", "Sizwe Mthethwa",
+    "Nkosinathi Mndali", "Khetha Zungu", "Lethuxolo Moloi",
+    "Eugene Mtshali", "George Motsi", "Bonginkosi Sibiya",
+    "Lucas Langa", "Sbusiso Shezi", "Derrick Mbhele",
+    "Bongani Zulu", "Zimisele Mbambo", "Sanele Hadebe",
+    "Andile Khanyile", "Xolani Zuma", "Mlungiseleli Mkhangwana",
+    "Ayanda Shoba", "Mandla Msomi", "Lungisani Lamula",
+    "Irvin Dayi", "Lereko Nkofo", "Jabulani Mkhize",
+    "Gabriel Maquina", "Sakhiseni Mhlongo", "Mzimasi Buthi",
+    "Khethokwakhe Ngcobo", "Kwanele Mtungwa", "Sandile Sokhulu",
+    "Ntuthuko Duma", "Olwethu Mshuqwana", "Bakhusele Langa",
+    "Evans Kashambe", "Nicholas Mungazi", "Mesuli Hlatshwayo",
+    "Richman Cele", "Sakhile Lushozi", "Menzi Malunga",
+    "Orbert Nsele", "Njabulo Makhanya", "Nkosinamandla Mvelase",
+    "Thulasizwe Xaba", "Lindelani Mlotshwa", "Emmanuel Mkhwanazi",
+    "Siyanda Sithole", "Thembelihle Cele", "Sphamandla Majola",
+    "Sibongiseni Zindela", "Sizwe Ntuli", "Goodman Mvula",
   ],
   vehicles: [
     { reg: "CW61KFZN", make: "MAN TGS 19.360 4X2 BLS TRUCK" },
@@ -40,6 +42,11 @@ const SEED = {
     { reg: "DL19KHZN", make: "MAN TGX 26.520 6x4 BL SA" },
     { reg: "DL19JNZN", make: "MAN TGX 26.520 6x4 BL SA" },
     { reg: "DL63LMZN", make: "MAN TGX 26.520 6x4 BL SA" },
+    { reg: "DM62HRZN", make: "MAN TGX 26.520 6x4 BL SA" },
+    { reg: "DM62JBZN", make: "MAN TGX 26.520 6x4 BL SA" },
+    { reg: "DN12SNZN", make: "MAN TGX 26.520 6x4 BL SA" },
+    { reg: "DN83KKZN", make: "MAN TGX 33.520 6X4 BB SA GM" },
+    { reg: "DN83KDZN", make: "MAN TGX 33.520 6X4 BB SA GM" },
     { reg: "CB63YYZN", make: "Scania R410A 6X4 NZ TRUCK TRACTO" },
     { reg: "CR52PBZN", make: "Scania P360 A6X2NA FC CC" },
     { reg: "CR07DYZN", make: "Scania P360 A6X2NA TRUCK TRACTOR" },
@@ -50,14 +57,16 @@ const SEED = {
     { reg: "BL70YRZN", make: "Scania R460 A6x4 ZN Truck Tractor" },
     { reg: "BW37ZPZN", make: "Scania R460 A6x4 ZN" },
     { reg: "DG06MTZN", make: "Scania R460 A6X4NZ Truck Tractor" },
-    { reg: "CS51JMZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD4ZA" },
-    { reg: "BZ29XMZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD4ZA" },
     { reg: "CN13FDZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD5 ZA" },
     { reg: "CM62WJZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD5 ZA" },
-    { reg: "BH46XVZN", make: "Mercedes-Benz 1836LS/37 4X2 A/T T/T C/C" },
-    { reg: "BH46YVZN", make: "Mercedes-Benz 1836LS/37 4X2 A/T T/T C/C" },
-    { reg: "BH46YKZN", make: "Mercedes-Benz 1836LS/37 4X2 A/T T/T C/C" },
     { reg: "CC90YMZN", make: "Mercedes-Benz 1836LS/37 4X2 A/T T/T C/C" },
+    { reg: "DP12GGZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD5 ZA" },
+    { reg: "DP12GVZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD5 ZA" },
+    { reg: "DP12DWZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD5 ZA" },
+    { reg: "DP12FMZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD5 ZA" },
+    { reg: "DP21CYZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD5 ZA" },
+    { reg: "DP22BMZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD5 ZA" },
+    { reg: "DP21DLZN", make: "Mercedes-Benz MB Actros 1836LS/37 CKD5 ZA" },
     { reg: "CW04FPZN", make: "UD Trucks UD Trucks Croner PKE 280 (H32) JPCYZ" },
     { reg: "CW04FCZN", make: "UD Trucks UD Trucks Croner PKE 280 (H32) JPCYZ" },
     { reg: "CW23YRZN", make: "UD Trucks UD Trucks Croner PKE 280 (H32) JPCYZ" },
@@ -69,7 +78,6 @@ const SEED = {
     { reg: "CV86FCZN", make: "UD Trucks QUESTER GWE440 (EDD) 6X4 HR RET A/T T/T C/C" },
     { reg: "DC07VTZN", make: "UD Trucks QUESTER GWE440 TT AMT HR E55" },
     { reg: "DK08JHZN", make: "UD Trucks QUESTER GWE440(E55) 6X4 HR RET A/T T/T C/C" },
-    { reg: "CG15JCZN", make: "FAW 28 SERIES JH6 28.500FT A/T T" },
     { reg: "DC48XMZN", make: "FAW 16.240FD 4X2 dc" },
     { reg: "CV78GFZN", make: "FAW JH6 28.500FT A/T T/T C/C" },
     { reg: "CW23ZJZN", make: "FAW JH6 28.500FT A/T T/T C/C" },
@@ -78,58 +86,112 @@ const SEED = {
     { reg: "AVEMEL3ZN", make: "Volvo FH 520 hp, 6x4 tractor FH 64T 3L 01" },
   ],
   trailers: [
-    { reg: "KSS404MP" }, { reg: "KSS406MP" }, { reg: "JTF217MP" },
-    { reg: "JTF221MP" }, { reg: "JTY599MP" }, { reg: "JTY604MP" },
-    { reg: "CM56YYZN" }, { reg: "CM56ZHZN" }, { reg: "KLX707MP" },
-    { reg: "KKF514MP" }, { reg: "CM19LTZN" }, { reg: "JMC423MP" },
-    { reg: "JKH532MP" }, { reg: "KDM893MP" }, { reg: "KDM892MP" },
-    { reg: "HKF450MP" }, { reg: "KFW492MP" }, { reg: "FYF542MP" },
-    { reg: "CV58NBZN" }, { reg: "CB48FZZN" }, { reg: "JWY177MP" },
-    { reg: "JWY174MP" }, { reg: "JDH166MP" }, { reg: "DF84DTZN" },
-    { reg: "CB95TJZN" }, { reg: "JSJ898MP" }, { reg: "JYD861MP" },
-    { reg: "JWS683MP" }, { reg: "CF55GMZN" }, { reg: "DB69JTZN" },
-    { reg: "JDD227MP" }, { reg: "JMC416MP" }, { reg: "HHK228MP" },
-    { reg: "HMJ556MP" }, { reg: "CY36LLZN" }, { reg: "CY36LCZN" },
-    { reg: "CH03HZZN" }, { reg: "CH03LSZN" }, { reg: "FXF156MP" },
-    { reg: "FXF161MP" }, { reg: "JJV973MP" }, { reg: "JJV970MP" },
-    { reg: "JVJ579MP" }, { reg: "JVJ574MP" }, { reg: "CZ88FTZN" },
-    { reg: "KRV560MP" }, { reg: "KRL661MP" }, { reg: "KRL657MP" },
-    { reg: "KSK598MP" }, { reg: "CF55GBZN" }, { reg: "KVY217MP" },
-    { reg: "KVY214MP" }, { reg: "KVY224MP" }, { reg: "KXD005MP" },
-    { reg: "KXD010MP" }, { reg: "KXD003MP" }, { reg: "KYK003MP" },
-    { reg: "LGP610MP" }, { reg: "BH46KKZN" }, { reg: "BH46MSZN" },
-    { reg: "BH46XJZN" }, { reg: "LBM581MP" }, { reg: "LCR884MP" },
-    { reg: "LFM371MP" }, { reg: "LFK876MP" }, { reg: "LGB507MP" },
-    { reg: "LGB506MP" }, { reg: "LFK879MP" }, { reg: "LJZ024MP" },
-    { reg: "LJZ032MP" }, { reg: "LMG488MP" }, { reg: "LMG492MP" },
-    { reg: "LLT381MP" }, { reg: "LMV730MP" }, { reg: "LNP162MP" },
+    { reg: "KSS404MP", make: "Afrit", type: "Tautliner back piece", year: "2019" },
+    { reg: "KSS406MP", make: "Afrit", type: "Tautliner front piece", year: "2019" },
+    { reg: "JTF217MP", make: "Motor Trail", type: "Tri-axle flatdeck", year: "2013" },
+    { reg: "JTF221MP", make: "Pinetown Truck Body", type: "Tri-axle flatdeck", year: "2010" },
+    { reg: "JTY599MP", make: "Afrit", type: "Superlink flatdeck back piece", year: "2000" },
+    { reg: "JTY604MP", make: "Afrit", type: "Superlink flatdeck front piece", year: "2000" },
+    { reg: "CM56YYZN", make: "Paramount Trailers", type: "Superlink flatdeck front piece", year: "2012" },
+    { reg: "CM56ZHZN", make: "Paramount Trailers", type: "Superlink flatdeck back piece", year: "2012" },
+    { reg: "KLX707MP", make: "Henred Fruehauf", type: "Tri-axle lift axle skeletal", year: "2021" },
+    { reg: "KKF514MP", make: "Henred Fruehauf", type: "Double axle skeletal", year: "2021" },
+    { reg: "CM19LTZN", make: "Henred Fruehauf", type: "Slider skeletal", year: "2018" },
+    { reg: "JMC423MP", make: "Baimic", type: "6 m skeletal", year: "2006" },
+    { reg: "JKH532MP", make: "Road Hog", type: "Tri-axle lift axle skeletal", year: "2015" },
+    { reg: "KDM893MP", make: "Road Hog", type: "Slider skeletal", year: "2008" },
+    { reg: "KDM892MP", make: "Baimic", type: "6 m skeletal", year: "2018" },
+    { reg: "HKF450MP", make: "Henred Fruehauf", type: "Tri-axle skeletal", year: "2021" },
+    { reg: "KFW492MP", make: "Pinetown Truck Body", type: "Tri-axle flatdeck - 13 m", year: "2013" },
+    { reg: "FYF542MP", make: "SA Truck Bodies", type: "Tri-axle skeletal", year: "2012" },
+    { reg: "CV58NBZN", make: "Road Hog", type: "Tri-axle lift axle skeletal", year: "2015" },
+    { reg: "CB48FZZN", make: "Henred Fruehauf", type: "Slider skeletal", year: "2017" },
+    { reg: "JWY177MP", make: "Kearney's", type: "Superlink flatdeck back piece", year: "2011" },
+    { reg: "JWY174MP", make: "Kearney's", type: "Superlink flatdeck front piece", year: "2011" },
+    { reg: "JDH166MP", make: "Paramount Trailers", type: "Tri-axle flatdeck", year: "2011" },
+    { reg: "DF84DTZN", make: "Henred Fruehauf", type: "Slider skeletal", year: "2018" },
+    { reg: "CB95TJZN", make: "Road Hog", type: "Tri-axle lift axle skeletal", year: "2015" },
+    { reg: "JSJ898MP", make: "Baimic", type: "6 m skeletal", year: "2006" },
+    { reg: "JYD861MP", make: "Afrit", type: "Superlink flatdeck back piece", year: "2004" },
+    { reg: "JWS683MP", make: "Afrit", type: "Superlink flatdeck front piece", year: "2001" },
+    { reg: "CF55GMZN", make: "Motor Trail", type: "Slider skeletal", year: "2013" },
+    { reg: "DB69JTZN", make: "Motor Trail", type: "6 m skeletal", year: "2013" },
+    { reg: "JDD227MP", make: "Henred Fruehauf", type: "Tri-axle flatdeck", year: "1995" },
+    { reg: "JMC416MP", make: "Baimic", type: "6 m skeletal", year: "2006" },
+    { reg: "HHK228MP", make: "Motor Trail", type: "Slider skeletal", year: "2014" },
+    { reg: "HMJ556MP", make: "Road Hog", type: "Superlink back piece", year: "2008" },
+    { reg: "CY36LLZN", make: "Paramount Trailers", type: "Superlink flatdeck back piece", year: "2013" },
+    { reg: "CY36LCZN", make: "Paramount Trailers", type: "Superlink flatdeck front piece", year: "2013" },
+    { reg: "CH03HZZN", make: "Pinetown Truck Body", type: "Superlink flatdeck front piece", year: "2013" },
+    { reg: "CH03LSZN", make: "Pinetown Truck Body", type: "Tri-axle flatdeck", year: "2013" },
+    { reg: "FXF156MP", make: "Road Hog", type: "Superlink flatdeck back piece", year: "2007" },
+    { reg: "FXF161MP", make: "Road Hog", type: "Superlink flatdeck front piece", year: "2007" },
+    { reg: "JJV973MP", make: "Paramount Trailers", type: "Superlink flatdeck back piece", year: "1999" },
+    { reg: "JJV970MP", make: "Paramount Trailers", type: "Superlink flatdeck front piece", year: "1999" },
+    { reg: "JVJ579MP", make: "Paramount Trailers", type: "Superlink front piece", year: "2012" },
+    { reg: "JVJ574MP", make: "Paramount Trailers", type: "Superlink flatdeck back piece", year: "2012" },
+    { reg: "CZ88FTZN", make: "MAK Bodies", type: "Tri-axle flatdeck", year: "2005" },
+    { reg: "KRV560MP", make: "SA Truck Bodies", type: "Tri-axle flatdeck - 14 m", year: "2022" },
+    { reg: "KRL661MP", make: "Road Hog", type: "Tri-axle skeletal", year: "2018" },
+    { reg: "KRL657MP", make: "Road Hog", type: "Tri-axle skeletal", year: "2016" },
+    { reg: "KSK598MP", make: "Kearney's", type: "6 m skeletal", year: "2005" },
+    { reg: "KVY217MP", make: "Road Hog", type: "Tri-axle lift axle skeletal", year: "2023" },
+    { reg: "KVY214MP", make: "Road Hog", type: "Tri-axle lift axle skeletal", year: "2023" },
+    { reg: "KVY224MP", make: "Road Hog", type: "Double axle skeletal", year: "2023" },
+    { reg: "KXD005MP", make: "Road Hog", type: "Double axle skeletal", year: "2023" },
+    { reg: "KXD010MP", make: "Road Hog", type: "Double axle skeletal", year: "2023" },
+    { reg: "KXD003MP", make: "Road Hog", type: "Double axle skeletal", year: "2023" },
+    { reg: "KYK003MP", make: "Henred Fruehauf", type: "Double axle skeletal", year: "1997" },
+    { reg: "LGP610MP", make: "Transwerk", type: "Double axle skeletal", year: "1997" },
+    { reg: "BH46KKZN", make: "Henred Fruehauf", type: "Double axle skeletal", year: "2022" },
+    { reg: "BH46MSZN", make: "Henred Fruehauf", type: "Double axle skeletal", year: "2022" },
+    { reg: "BH46XJZN", make: "Henred Fruehauf", type: "Double axle skeletal", year: "2022" },
+    { reg: "LBM581MP", make: "Road Hog", type: "Slider skeletal", year: "2024" },
+    { reg: "LCR884MP", make: "Road Hog", type: "6 m skeletal - special", year: "2024" },
+    { reg: "LFM371MP", make: "TOHF", type: "Double axle skeletal", year: "2022" },
+    { reg: "LFK876MP", make: "UBT", type: "Tri-axle skeletal", year: "2024" },
+    { reg: "LGB507MP", make: "Road Hog", type: "Slider skeletal", year: "2025" },
+    { reg: "LGB506MP", make: "Road Hog", type: "6 m skeletal - special", year: "2025" },
+    { reg: "LFK879MP", make: "Texel", type: "Tri-axle flatdeck", year: "2024" },
+    { reg: "LJZ024MP", make: "Afrit", type: "Tautliner front piece", year: "2025" },
+    { reg: "LJZ032MP", make: "Afrit", type: "Tautliner back piece", year: "2025" },
+    { reg: "LMG488MP", make: "Prime Trailers", type: "Tautliner back piece", year: "2021" },
+    { reg: "LMG492MP", make: "Prime Trailers", type: "Tautliner front piece", year: "2021" },
+    { reg: "LLT381MP", make: "Motor Trail", type: "Tri-axle flatdeck", year: "2020" },
+    { reg: "LMV730MP", make: "Martin Trailers", type: "Four axle lowbed semi trailer", year: "2026" },
+    { reg: "LNP162MP", make: "Prime Trailers", type: "Tri-axle flatdeck", year: "2026" },
+    { reg: "LPP915MP", make: "Prime Trailers", type: "Tri-axle flatdeck", year: "2026" },
+    { reg: "LSH926MP", make: "Road Hog", type: "Tri-axle flatdeck", year: "2026" },
   ],
   balances: {},
   tenure: {
-    ["Sizwe Mthethwa"]: 1, ["Cebisani Xhobiso"]: 1,
-    ["Lungisani Lamula"]: 1, ["Khethokwakhe Ngcobo"]: 0,
-    ["Xolani Zuma"]: 1, ["Nkosiphendule Zintetweni"]: 1,
-    ["Bongani Zulu"]: 1, ["Brighton Zendera"]: 4,
-    ["George Motsi"]: 1, ["Nhlakanipho Gumede"]: 0,
-    ["Ayanda Shoba"]: 1, ["Bheki Mkhize"]: 0,
-    ["Sbusiso Shezi"]: 1, ["Ndumiso Makatini"]: 0,
-    ["Philani Dlamini"]: 2, ["Sibusiso Mtshali"]: 1,
-    ["Luyolo Mavundla"]: 0, ["Sandile Sokhulu"]: 0,
-    ["Mlungiseleli Mkhangwana"]: 1, ["Jabulani Mkhize"]: 0,
-    ["Gabriel Maquina"]: 0, ["Nkosinathi Ngubane"]: 0,
-    ["Nkanyiso Ntshangase"]: 0, ["Kwanele Mtungwa"]: 0,
-    ["Mzimasi Buthi"]: 0, ["Samuel Mutongi"]: 4,
-    ["Sakhiseni Mhlongo"]: 0, ["Siphamandla Dikinyeka"]: 1,
-    ["Derrick Mbhele"]: 1, ["Lusindiso Makhasi"]: 0,
-    ["Innocent Madonda"]: 1, ["Michael Matema"]: 4,
-    ["Zimisele Mbambo"]: 1, ["Irvin Dayi"]: 1,
-    ["Sanele Hadebe"]: 1, ["Eugene Mtshali"]: 1,
-    ["Sakhisene Magwaza"]: 4, ["Lucas Langa"]: 1,
-    ["Lereko Nkofo"]: 1, ["Mandla Msomi"]: 1,
-    ["Lethuxolo Moloi"]: 1, ["Andile Khanyile"]: 1,
-    ["Khetha Zungu"]: 1, ["Mbulisi Gumede"]: 0,
-    ["Bonginkosi Sibiya"]: 1, ["Nkosinathi Mndali"]: 1,
+    ["Sakhisene Magwaza"]: 4, ["Brighton Zendera"]: 4,
+    ["Michael Matema"]: 4, ["Samuel Mutongi"]: 4,
+    ["Philani Dlamini"]: 2, ["Sizwe Mthethwa"]: 1,
+    ["Nkosinathi Mndali"]: 1, ["Khetha Zungu"]: 1,
+    ["Lethuxolo Moloi"]: 1, ["Eugene Mtshali"]: 1,
+    ["George Motsi"]: 1, ["Bonginkosi Sibiya"]: 1,
+    ["Lucas Langa"]: 1, ["Sbusiso Shezi"]: 1,
+    ["Derrick Mbhele"]: 1, ["Bongani Zulu"]: 1,
+    ["Zimisele Mbambo"]: 1, ["Sanele Hadebe"]: 1,
+    ["Andile Khanyile"]: 1, ["Xolani Zuma"]: 1,
+    ["Mlungiseleli Mkhangwana"]: 1, ["Ayanda Shoba"]: 1,
+    ["Mandla Msomi"]: 1, ["Lungisani Lamula"]: 1,
+    ["Irvin Dayi"]: 1, ["Lereko Nkofo"]: 1,
+    ["Jabulani Mkhize"]: 0, ["Gabriel Maquina"]: 0,
+    ["Sakhiseni Mhlongo"]: 0, ["Mzimasi Buthi"]: 0,
+    ["Khethokwakhe Ngcobo"]: 0, ["Kwanele Mtungwa"]: 0,
+    ["Sandile Sokhulu"]: 0,
   },
+};
+
+// Fleet office list of trucks, trailers and drivers. Raise the date when SEED changes.
+// Stored fleets that carry an older date get the new lists once. Back office edits made
+// after that are kept, as are passwords, leave balances, tenure and rates.
+const FLEET_LIST = "2026-12-24";
+const withFleetList = (f) => f.fleetList === FLEET_LIST ? f : {
+  ...f, fleetList: FLEET_LIST, drivers: SEED.drivers, vehicles: SEED.vehicles, trailers: SEED.trailers,
+  tenure: { ...SEED.tenure, ...(f.tenure || {}) },
 };
 
 const TRAILER_TYPES = ["Superlink", "Tri-axle", "Single diff", "Interlink", "Tautliner", "Abnormal"];
@@ -138,53 +200,7 @@ const LEGS = [["import", "Imports"], ["export", "Exports"], ["local", "Local"]];
 const LEG_FORM = [["import", "Up leg"], ["export", "Down leg"], ["local", "Local"]];
 const LEG_LABEL = { import: "Imports", export: "Exports", local: "Local" };
 
-// Make, body and year per trailer, from the Cartrack active list of 17 April 2026.
-// Kept apart from the stored fleet so it also shows for registrations already saved.
-// A year is left out where Cartrack lists the unit with two different years.
-const TRAILER_DETAILS = {
-  JTY604MP: "Afrit tautliner",
-  KLX707MP: "Henred Fruehauf 2021",
-  KKF514MP: "Henred Fruehauf 2021",
-  JMC423MP: "Baimic",
-  JKH532MP: "Road Hog 2015",
-  KDM893MP: "Road Hog 2008",
-  KDM892MP: "Baimic",
-  HKF450MP: "Henred Fruehauf",
-  CV58NBZN: "Road Hog 2015",
-  CB48FZZN: "Henred Fruehauf 2017",
-  JWY174MP: "Kearneys",
-  CB95TJZN: "Road Hog 2015",
-  JSJ898MP: "Baimic",
-  JYD861MP: "Afrit tautliner",
-  JWS683MP: "Afrit",
-  CF55GMZN: "Motor Trail tri-axle 2013",
-  DB69JTZN: "Motor Trail",
-  JDD227MP: "Henred Fruehauf 1995",
-  HHK228MP: "Motor Trail 2014",
-  CY36LCZN: "Paramount Trailers 2013",
-  FXF156MP: "Road Hog 2007",
-  FXF161MP: "Road Hog 2007",
-  JJV973MP: "Paramount Trailers 1999",
-  JJV970MP: "Paramount Trailers",
-  JVJ579MP: "Paramount Trailers 2012",
-  CZ88FTZN: "MAK Bodies 12 m 2005",
-  KSK598MP: "Kearneys tri-axle tautliner 2005",
-  CF55GBZN: "Henred Fruehauf 2021",
-  KVY217MP: "Road Hog 2023",
-  KYK003MP: "Henred Fruehauf skeletal 1997",
-  BH46KKZN: "Henred Fruehauf",
-  BH46MSZN: "Henred Fruehauf 2022",
-  BH46XJZN: "Henred Fruehauf 2022",
-  LBM581MP: "Road Hog 2024",
-  LCR884MP: "Road Hog 2024",
-  LFM371MP: "TOHF tridem platform 2022",
-  LGB507MP: "Road Hog 2025",
-  LGB506MP: "Road Hog 2025",
-  LFK879MP: "Texel tridem semi 2024",
-  LJZ024MP: "Afrit tandem 2025",
-  LJZ032MP: "Afrit tandem 2025",
-};
-const trailerWithDetails = (reg) => TRAILER_DETAILS[reg] ? `${reg} \u2014 ${TRAILER_DETAILS[reg]}` : reg;
+const trailerDetails = (x) => [x.make, x.type, x.year].filter(Boolean).join(", ");
 
 const OPS_PIN = "Avemel26";
 const ADMIN_PIN = "Avemel27";
@@ -854,7 +870,7 @@ function FleetManage({ fleet, saveFleet, data }) {
           <div key={x.reg} className="bg-white rounded-xl p-3 border shadow-sm flex justify-between items-center" style={{ borderColor: "#e5e5e5" }}>
             <div>
               <div className="font-bold" style={{ color: DARK }}>{x.reg}</div>
-              {TRAILER_DETAILS[x.reg] && <div className="text-xs text-gray-500">{TRAILER_DETAILS[x.reg]}</div>}
+              {trailerDetails(x) && <div className="text-xs text-gray-500">{trailerDetails(x)}</div>}
             </div>
             <div className="flex items-center gap-3">
               <StatusTag reg={x.reg} isTrailer={true} data={data} />
@@ -944,7 +960,7 @@ export default function App() {
   const [session, setSession] = useState(saved);
   const [view, setView] = useState("driver");
   const [data, setData] = useState({ trips: [], leave: [], payslips: {}, faults: [], announcements: [], updatedAt: 0 });
-  const [fleet, setFleet] = useState({ ...SEED, rates: RATE_DEFAULTS, driverAuth: {}, updatedAt: 0 });
+  const [fleet, setFleet] = useState({ ...SEED, fleetList: FLEET_LIST, rates: RATE_DEFAULTS, driverAuth: {}, updatedAt: 0 });
   const [ready, setReady] = useState(false);
   const dataRef = useRef(data); useEffect(() => { dataRef.current = data; }, [data]);
   const fleetRef = useRef(fleet); useEffect(() => { fleetRef.current = fleet; }, [fleet]);
@@ -978,14 +994,14 @@ export default function App() {
       const d = await sget("avemel:data:v2");
       const f = await sget("avemel:fleet:v3");
       setData(d ? { trips: d.trips || [], leave: d.leave || [], payslips: d.payslips || {}, faults: d.faults || [], announcements: d.announcements || [], updatedAt: d.updatedAt || 0 } : { trips: [], leave: [], payslips: {}, faults: [], announcements: [], updatedAt: 0 });
-      if (f) setFleet({ ...f, balances: f.balances || {}, tenure: f.tenure || {}, rates: f.rates || RATE_DEFAULTS, driverAuth: f.driverAuth || {} }); else sset("avemel:fleet:v3", { ...SEED, rates: RATE_DEFAULTS, driverAuth: {}, updatedAt: Date.now() });
+      if (f) setFleet({ ...withFleetList(f), balances: f.balances || {}, tenure: withFleetList(f).tenure || {}, rates: f.rates || RATE_DEFAULTS, driverAuth: f.driverAuth || {} }); else sset("avemel:fleet:v3", { ...SEED, fleetList: FLEET_LIST, rates: RATE_DEFAULTS, driverAuth: {}, updatedAt: Date.now() });
       setReady(true);
     })();
     const iv = setInterval(async () => {
       const d = await sget("avemel:data:v2");
       if (d && (d.updatedAt || 0) > dataRef.current.updatedAt) setData({ trips: d.trips || [], leave: d.leave || [], payslips: d.payslips || {}, faults: d.faults || [], announcements: d.announcements || [], updatedAt: d.updatedAt || 0 });
       const f = await sget("avemel:fleet:v3");
-      if (f && (f.updatedAt || 0) > fleetRef.current.updatedAt) setFleet({ ...f, balances: f.balances || {}, tenure: f.tenure || {}, rates: f.rates || RATE_DEFAULTS, driverAuth: f.driverAuth || {} });
+      if (f && (f.updatedAt || 0) > fleetRef.current.updatedAt) setFleet({ ...withFleetList(f), balances: f.balances || {}, tenure: withFleetList(f).tenure || {}, rates: f.rates || RATE_DEFAULTS, driverAuth: f.driverAuth || {} });
     }, 8000);
     return () => clearInterval(iv);
   }, []);
@@ -1232,7 +1248,7 @@ function AssignStep({ driver, fleet, addTrip, data }) {
       <div className="flex gap-2 mt-1">
         <select value={pickT} onChange={e => setPickT(e.target.value)} className="flex-1 px-3 py-2 rounded-lg border" style={{ borderColor: "#ddd" }}>
           <option value="">Select unit\u2026</option>
-          {fleet.trailers.filter(x => !trailers.includes(x.reg) && !inTrl.has(x.reg)).map(x => <option key={x.reg} value={x.reg}>{trailerWithDetails(x.reg)}</option>)}
+          {fleet.trailers.filter(x => !trailers.includes(x.reg) && !inTrl.has(x.reg)).map(x => <option key={x.reg} value={x.reg}>{x.reg}{trailerDetails(x) ? ` \u2014 ${trailerDetails(x)}` : ""}</option>)}
         </select>
         <button onClick={addTrailer} disabled={!pickT} className="px-4 rounded-lg text-white font-semibold disabled:opacity-40" style={{ background: DARK }}>Add</button>
       </div>
