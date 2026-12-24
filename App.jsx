@@ -138,6 +138,54 @@ const LEGS = [["import", "Imports"], ["export", "Exports"], ["local", "Local"]];
 const LEG_FORM = [["import", "Up leg"], ["export", "Down leg"], ["local", "Local"]];
 const LEG_LABEL = { import: "Imports", export: "Exports", local: "Local" };
 
+// Make, body and year per trailer, from the Cartrack active list of 17 April 2026.
+// Kept apart from the stored fleet so it also shows for registrations already saved.
+// A year is left out where Cartrack lists the unit with two different years.
+const TRAILER_DETAILS = {
+  JTY604MP: "Afrit tautliner",
+  KLX707MP: "Henred Fruehauf 2021",
+  KKF514MP: "Henred Fruehauf 2021",
+  JMC423MP: "Baimic",
+  JKH532MP: "Road Hog 2015",
+  KDM893MP: "Road Hog 2008",
+  KDM892MP: "Baimic",
+  HKF450MP: "Henred Fruehauf",
+  CV58NBZN: "Road Hog 2015",
+  CB48FZZN: "Henred Fruehauf 2017",
+  JWY174MP: "Kearneys",
+  CB95TJZN: "Road Hog 2015",
+  JSJ898MP: "Baimic",
+  JYD861MP: "Afrit tautliner",
+  JWS683MP: "Afrit",
+  CF55GMZN: "Motor Trail tri-axle 2013",
+  DB69JTZN: "Motor Trail",
+  JDD227MP: "Henred Fruehauf 1995",
+  HHK228MP: "Motor Trail 2014",
+  CY36LCZN: "Paramount Trailers 2013",
+  FXF156MP: "Road Hog 2007",
+  FXF161MP: "Road Hog 2007",
+  JJV973MP: "Paramount Trailers 1999",
+  JJV970MP: "Paramount Trailers",
+  JVJ579MP: "Paramount Trailers 2012",
+  CZ88FTZN: "MAK Bodies 12 m 2005",
+  KSK598MP: "Kearneys tri-axle tautliner 2005",
+  CF55GBZN: "Henred Fruehauf 2021",
+  KVY217MP: "Road Hog 2023",
+  KYK003MP: "Henred Fruehauf skeletal 1997",
+  BH46KKZN: "Henred Fruehauf",
+  BH46MSZN: "Henred Fruehauf 2022",
+  BH46XJZN: "Henred Fruehauf 2022",
+  LBM581MP: "Road Hog 2024",
+  LCR884MP: "Road Hog 2024",
+  LFM371MP: "TOHF tridem platform 2022",
+  LGB507MP: "Road Hog 2025",
+  LGB506MP: "Road Hog 2025",
+  LFK879MP: "Texel tridem semi 2024",
+  LJZ024MP: "Afrit tandem 2025",
+  LJZ032MP: "Afrit tandem 2025",
+};
+const trailerWithDetails = (reg) => TRAILER_DETAILS[reg] ? `${reg} \u2014 ${TRAILER_DETAILS[reg]}` : reg;
+
 const OPS_PIN = "Avemel26";
 const ADMIN_PIN = "Avemel27";
 const WORKSHOP_PIN = "Avemel28";
@@ -804,7 +852,10 @@ function FleetManage({ fleet, saveFleet, data }) {
       <div className="space-y-2">
         {fleet.trailers.map(x => (
           <div key={x.reg} className="bg-white rounded-xl p-3 border shadow-sm flex justify-between items-center" style={{ borderColor: "#e5e5e5" }}>
-            <div className="font-bold" style={{ color: DARK }}>{x.reg}</div>
+            <div>
+              <div className="font-bold" style={{ color: DARK }}>{x.reg}</div>
+              {TRAILER_DETAILS[x.reg] && <div className="text-xs text-gray-500">{TRAILER_DETAILS[x.reg]}</div>}
+            </div>
             <div className="flex items-center gap-3">
               <StatusTag reg={x.reg} isTrailer={true} data={data} />
               <button onClick={() => rmTrailer(x.reg)} className="text-xs underline text-gray-400">Remove</button>
@@ -1181,7 +1232,7 @@ function AssignStep({ driver, fleet, addTrip, data }) {
       <div className="flex gap-2 mt-1">
         <select value={pickT} onChange={e => setPickT(e.target.value)} className="flex-1 px-3 py-2 rounded-lg border" style={{ borderColor: "#ddd" }}>
           <option value="">Select unit\u2026</option>
-          {fleet.trailers.filter(x => !trailers.includes(x.reg) && !inTrl.has(x.reg)).map(x => <option key={x.reg} value={x.reg}>{x.reg}</option>)}
+          {fleet.trailers.filter(x => !trailers.includes(x.reg) && !inTrl.has(x.reg)).map(x => <option key={x.reg} value={x.reg}>{trailerWithDetails(x.reg)}</option>)}
         </select>
         <button onClick={addTrailer} disabled={!pickT} className="px-4 rounded-lg text-white font-semibold disabled:opacity-40" style={{ background: DARK }}>Add</button>
       </div>
