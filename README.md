@@ -5,7 +5,7 @@ Flat layout (all code at the top level) so GitHub web uploads can't nest files w
 ## Logins
 - Driver - selects name + personal password (set in the Admin back office)
 - Operations - PIN: 0000
-- HR & Payroll - PIN: 0000
+- HR & Payroll - PIN: 2903
 - Workshop - PIN: 0000
 - Admin (back office) - PIN: 9999
   Two tabs: Drivers (add/remove drivers, set passwords) and Fleet list

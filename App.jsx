@@ -203,7 +203,7 @@ const LEG_LABEL = { import: "Imports", export: "Exports", local: "Local" };
 const trailerDetails = (x) => [x.make, x.type, x.year].filter(Boolean).join(", ");
 
 const OPS_PIN = "0000";
-const ADMIN_PIN = "0000";
+const ADMIN_PIN = "2903";
 const WORKSHOP_PIN = "0000";
 const BACKEND_PIN = "9999";
 const FAULT_SEV = ["Minor", "Major", "Critical"];
