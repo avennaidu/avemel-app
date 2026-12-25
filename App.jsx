@@ -202,10 +202,10 @@ const LEG_LABEL = { import: "Imports", export: "Exports", local: "Local" };
 
 const trailerDetails = (x) => [x.make, x.type, x.year].filter(Boolean).join(", ");
 
-const OPS_PIN = "Avemel26";
-const ADMIN_PIN = "Avemel27";
-const WORKSHOP_PIN = "Avemel28";
-const BACKEND_PIN = "2418";
+const OPS_PIN = "0000";
+const ADMIN_PIN = "0000";
+const WORKSHOP_PIN = "0000";
+const BACKEND_PIN = "0000";
 const FAULT_SEV = ["Minor", "Major", "Critical"];
 const FAULT_SEV_COLOR = { Minor: "#b58100", Major: "#d2691e", Critical: "#b00020" };
 // Vehicle regs that currently have an unresolved workshop fault.
