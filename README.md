@@ -7,7 +7,7 @@ Flat layout (all code at the top level) so GitHub web uploads can't nest files w
 - Operations - PIN: 0000
 - HR & Payroll - PIN: 0000
 - Workshop - PIN: 0000
-- Admin (back office) - PIN: 0000
+- Admin (back office) - PIN: 9999
   Two tabs: Drivers (add/remove drivers, set passwords) and Fleet list
   (add/remove trucks & trailers, see live availability).
 Change PINs in App.jsx (OPS_PIN / ADMIN_PIN / WORKSHOP_PIN / BACKEND_PIN).

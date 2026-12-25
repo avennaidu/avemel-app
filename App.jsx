@@ -205,7 +205,7 @@ const trailerDetails = (x) => [x.make, x.type, x.year].filter(Boolean).join(", "
 const OPS_PIN = "0000";
 const ADMIN_PIN = "0000";
 const WORKSHOP_PIN = "0000";
-const BACKEND_PIN = "0000";
+const BACKEND_PIN = "9999";
 const FAULT_SEV = ["Minor", "Major", "Critical"];
 const FAULT_SEV_COLOR = { Minor: "#b58100", Major: "#d2691e", Critical: "#b00020" };
 // Vehicle regs that currently have an unresolved workshop fault.
